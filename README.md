@@ -37,6 +37,21 @@ Travelers can explore places to stay and nearby attractions, save a shortlist, a
 
 [Open the live Vijaya Stays prototype](https://vijaya-stays.vercel.app/) · [Read the assignment report](https://github.com/kiranskk2797/vijaya-stays/blob/HEAD/reports/Vijaya-Stays-Airtribe-Assignment-Report.pdf) · [Explore the prototype repository](https://github.com/kiranskk2797/vijaya-stays)
 
+### 4. ProGylls — Learning Product Management Through Practice
+
+**Category:** Learning Product & Interactive Prototype
+
+ProGylls is a product concept for aspiring product managers to learn and apply PM concepts through short pre-reads, quick drills, case-based practice, and progress tracking. The current local pilot uses a Swiggy checkout price-shock scenario to take learners from investigation to evidence-based revision.
+
+- Designed a guided learning journey from onboarding and skill selection to practice and progress.
+- Structured the pilot curriculum and practice activities around applying concepts to realistic scenarios.
+- Built a local web prototype with learner accounts, lesson guides, drills, a case exercise, XP, and progress tracking.
+- Added retry and self-assessment steps so learners can revisit and reflect on their answers.
+
+[Read the project case study](./06-prototypes/progylls/README.md) · [Explore the source code](https://github.com/kiranskk2797/progylls) · [View the curriculum](https://github.com/kiranskk2797/progylls/blob/main/docs/CURRICULUM.md)
+
+*The prototype is a local pilot in active development. Learner research, usability validation, and learning outcomes have not yet been established.*
+
 ## Product Management Skills
 
 - **Product Discovery:** Problem framing, user research, opportunity identification
