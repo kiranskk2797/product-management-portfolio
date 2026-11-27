@@ -1,25 +1,19 @@
-
 # Product Prototypes
 
-This section showcases products and prototypes I have built.
+This section documents interactive product concepts, the decisions behind them, and the limits of each prototype.
 
-## Projects
-- Vijaya Stays — Accommodation discovery prototype
-- ProGylls — Product management practice platform
+## ProGylls — Product Management Learning Platform
 
-Each project will document its problem, users, features, design decisions, implementation and limitations.
+A local pilot for guided PM learning through short lessons, practice drills, a case simulation, and progress tracking. The current practice journey uses a fictional Swiggy checkout price-shock scenario.
 
+[Read the project case study](./progylls/README.md) · [Source code](https://github.com/kiranskk2797/progylls) · [Curriculum](https://github.com/kiranskk2797/progylls/blob/main/docs/CURRICULUM.md)
 
-## Project Links
+The pilot has a limited set of implemented activities; learner research, usability validation, and learning outcomes are not yet established.
 
-- **Live Prototype:** https://vijaya-stays.vercel.app/
-- **Source Code:** https://github.com/kiranskk2797/vijaya-stays
+## Vijaya Stays — Accommodation Discovery
 
-## Project Type
+A deployed assignment prototype for exploring stays and nearby attractions around Hampi.
 
-Frontend prototype developed as part of a project assignment.
+[Read the project case study](./vijaya-stays/README.md) · [Live prototype](https://vijaya-stays.vercel.app/) · [Source code](https://github.com/kiranskk2797/vijaya-stays)
 
-## Current Status
-
-Deployed prototype available for demonstration. User validation, commercial launch and business impact have not been established.
-
+User validation, commercial launch, and business impact have not been established.
