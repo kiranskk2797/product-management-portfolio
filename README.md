@@ -52,6 +52,12 @@ ProGylls is a product concept for aspiring product managers to learn and apply P
 
 *The prototype is a local pilot in active development. Learner research, usability validation, and learning outcomes have not yet been established.*
 
+## Additional Case Studies
+
+The portfolio also includes assignment reports covering AI support operations, B2B product strategy, product-led growth, funnel optimisation and retention, system design, content-response workflows, ride discovery, UX redesign, and product communication.
+
+[Explore the additional case studies](./07-additional-case-studies/README.md)
+
 ## Product Management Skills
 
 - **Product Discovery:** Problem framing, user research, opportunity identification
@@ -71,6 +77,7 @@ ProGylls is a product concept for aspiring product managers to learn and apply P
 | [04 — PRDs and Execution](./04-prds-and-execution/) | Product requirements and delivery |
 | [05 — Product Analytics](./05-product-analytics/) | Metrics and analytical problem-solving |
 | [06 — Prototypes](./06-prototypes/) | Interactive product concepts |
+| [07 — Additional Case Studies](./07-additional-case-studies/) | Supporting product-management assignment reports |
 
 ## About
 
